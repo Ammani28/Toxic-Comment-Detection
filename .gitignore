@@ -1,0 +1,8 @@
+rakshaka_ai_model/
+*.h5
+*.bin
+*.pt
+*.onnx
+*.safetensors
+*.pth
+*.json
