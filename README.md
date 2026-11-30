@@ -102,8 +102,7 @@ A class-balanced **70,000-comment** Pan-South Indian corpus (`35,000` toxic / `3
 
 ```bash
 # 1. Clone the repository
-git clone [https://github.com/Ammani28/Toxic-Comment-Detection.git](https://github.com/Ammani28/Toxic-Comment-Detection.git)
-cd Toxic-Comment-Detection
+git clone https://github.com/Ammani28/Toxic-Comment-Detection.git
 
 # 2. Install dependencies
 pip install torch transformers pandas scikit-learn requests datasets
